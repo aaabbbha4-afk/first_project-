@@ -1,3 +1,5 @@
 events.log
-
+*.log
+!ebll.log
+logs/*
 
